@@ -6,9 +6,9 @@ I built it for Session 5 (SLAM and Manipulation) of Summer of Robotics, July 202
 
 ## Q_1 – Waypoint patrol with Nav2
 
-![The rover at the third waypoint in Gazebo, with its path on the map in RViz and the patrol log](patrol.jpg)
+[![The rover driving through three waypoints in Gazebo, with its path on the map in RViz](docs/media/patrol.gif)](docs/media/patrol.mp4)
 
-*In the recorded run, the rover reached all three waypoints. The blue line in RViz is its path.*
+*In the recorded run, the rover reached all three waypoints. The blue line in RViz is its path. Sped up 14 times. Click for the full recording, or [download it](https://github.com/NileshRanjan404/SLAM-and-Manipulation/raw/main/docs/media/patrol.mp4) (4 min 49 s, 6 MB).*
 
 `Q_1/waypoint_patrol.py` sends the rover through three map goals, each with its own heading, using Nav2's `FollowWaypoints` action.
 
@@ -20,9 +20,9 @@ AMCL localises the rover on a saved map, and Nav2 plans the path between waypoin
 
 ## Q_2 – Closed-form inverse kinematics for a 4-joint arm
 
-![The arm at its target in Gazebo and RViz, with the log showing the trajectory succeeded](arm.jpg)
+[![The arm moving to its target in Gazebo and RViz](docs/media/arm.gif)](docs/media/arm.mp4)
 
-*In the recorded run, the arm was given the target (0.25, 0.10, 0.15) m, and the controller reported success.*
+*In the recorded run, the arm was given the target (0.25, 0.10, 0.15) m, and the controller reported success. Sped up 2 times. Click for the full recording, or [download it](https://github.com/NileshRanjan404/SLAM-and-Manipulation/raw/main/docs/media/arm.mp4) (51 s, 1 MB).*
 
 `Q_2/custom_ik.py` computes the joint angles that place the arm's end effector at a target point (x, y, z), then sends them straight to the arm controller. It does not use MoveIt 2.
 
